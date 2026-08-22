@@ -8,7 +8,7 @@ securely and log in using their credentials.
 - ReactJS, React-Redux, NodeJS, ExpressJS, Socket.io, MongoDB, Mongoose
 
 ##### How this project can be extended? ​
-- We can imnplement voice recording and calling feature
+- We can implement voice recording and calling feature
 - We can implement standard encryption of messages for end to end encryption.
 - We can add search functionality for messages
 
